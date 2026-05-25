@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sostenible</title>
+    <style>
+        /* --- ESTILOS GENERALES (MODO OSCURO) --- */
+        body {
+            font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+            background-color: #121824; 
+            color: #e2e8f0; 
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; 
+        }
+
+        /* --- MENÚ DE NAVEGACIÓN --- */
+        nav {
+            background-color: #0b0f19; 
+            position: fixed; 
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; 
+        }
+
+        nav li a {
+            display: block;
+            color: #94a3b8;
+            text-align: center;
+            padding: 16px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        nav li a:link { color: #94a3b8; }
+        nav li a:visited { color: #64748b; }
+        nav li a:hover {
+            background-color: #00d2ff; 
+            color: #0b0f19; 
+        }
+        nav li a:active {
+            background-color: #00a8cc;
+        }
+
+        /* --- CONTENIDO PRINCIPAL --- */
+        .container {
+            width: 80%;
+            margin: auto;
+            padding: 20px;
+            margin-top: 80px; 
+        }
+
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid #1e293b; 
+        }
+
+        h1, h2 {
+            color: #00d2ff; 
+            text-align: center;
+            text-shadow: 0 0 10px rgba(0, 210, 255, 0.2);
+        }
+
+        .intro-box {
+            background-color: #1e293b; 
+            padding: 20px;
+            border-left: 5px solid #00d2ff; 
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            margin-bottom: 30px;
+            line-height: 1.6; 
+            border-radius: 0 8px 8px 0;
+        }
+
+        .img-banner {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px auto;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+            filter: brightness(0.9); 
+        }
+
+        /* --- TABLA --- */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            background-color: #1e293b;
+        }
+
+        th, td {
+            border: 1px solid #334155;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #0b0f19;
+            color: #00d2ff;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        tr:nth-child(even) {
+            background-color: #161e2e;
+        }
+
+        tr:hover {
+            background-color: #24334d;
+            cursor: pointer;
+        }
+
+        /* --- LISTAS --- */
+        ul.beneficios-lista {
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+
+        ul.beneficios-lista li::marker {
+            color: #00d2ff;
+            font-size: 1.2em;
+        }
+
+        /* --- BOTÓN PARA NUEVA PESTAÑA --- */
+        .btn-link {
+            display: block;
+            background-color: #9d4edd;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            border-radius: 4px;
+            max-width: 300px;
+            margin: 30px auto 0 auto;
+            box-shadow: 0 4px 12px rgba(157, 78, 221, 0.3);
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        .btn-link:hover {
+            background-color: #7b2cbf;
+            transform: translateY(-2px);
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        footer {
+            background-color: #0b0f19;
+            color: #64748b;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+            border-top: 1px solid #1e293b;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ CON ENLACE EXTERNO (target="_blank") -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#que-es">Desarrollo</a></li>
+            <li><a href="#pilares">Pilares</a></li>
+            <li><a href="#acciones">Acciones</a></li>
+            <li><a href="formulario.html" target="_blank">Actúa ↗</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        
+        <!-- SECCIÓN: INICIO -->
+        <section id="inicio">
+            <h1>Hacia un Futuro Sostenible y Verde</h1>
+            <img class="img-banner" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=800&auto=format&fit=crop" alt="Montañas verdes y naturaleza limpia">
+        </section>
+
+        <!-- SECCIÓN: ¿QUÉ ES? -->
+        <section id="que-es">
+            <h2>¿Qué es el Desarrollo Sostenible?</h2>
+            <div class="intro-box">
+                <p>El <b>desarrollo sostenible</b> es la capacidad de satisfacer las necesidades actuales de la humanidad sin comprometer los recursos ni las posibilidades de las futuras generaciones.</p>
+                <p>A diferencia del <i>crecimiento desmedido</i> (que explota la tierra sin mirar las consecuencias), la sostenibilidad busca un <b>equilibrio consciente entre la economía y la naturaleza</b>. La Agenda de la ONU plantea objetivos globales para erradicar la pobreza, proteger el planeta y asegurar la prosperidad para todos, entendiendo que los recursos naturales son finitos.</p>
+            </div>
+            <img class="img-banner" src="https://images.unsplash.com/photo-1508962914676-134849a727f0?q=80&w=800&auto=format&fit=crop" alt="Manos sosteniendo un brote de planta con tierra">
+        </section>
+
+        <!-- SECCIÓN: PILARES -->
+        <section id="pilares">
+            <h2>Los Tres Pilares de la Sostenibilidad</h2>
+            <p style="color: #94a3b8;">Para construir un mundo verde, no basta con limpiar; debemos reestructurar nuestros hábitos en múltiples niveles. Pasa el ratón sobre la tabla para ver el efecto visual (Hover):</p>
+            
+            <table>
+                <tr>
+                    <th>Área de Enfoque</th>
+                    <th>Descripción Clave</th>
+                    <th>Ejemplo Práctico</th>
+                </tr>
+                <tr>
+                    <td><b>Medioambiental</b></td>
+                    <td>Preservar la biodiversidad y proteger los ecosistemas naturales reduciendo la contaminación ambiental.</td>
+                    <td>Uso de energías renovables como la solar o eólica y reforestación de bosques nativos.</td>
+                </tr>
+                <tr>
+                    <td><b>Económico</b></td>
+                    <td>Promover sistemas de producción eficientes que generen riqueza justa sin destruir los recursos.</td>
+                    <td>Implementación de la economía circular, donde los residuos se transforman en materia prima.</td>
+                </tr>
+                <tr>
+                    <td><b>Social</b></td>
+                    <td>Asegurar que el progreso tecnológico y ecológico beneficie la salud y bienestar de todas las comunidades.</td>
+                    <td>Acceso universal a agua limpia, educación ambiental y condiciones de trabajo seguras.</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- SECCIÓN: ACCIONES -->
+        <section id="acciones">
+            <h2>¿Por qué nos beneficia tomar acción hoy?</h2>
+            <div class="intro-box" style="border-left-color: #9d4edd;">
+                <p>Adoptar un estilo de vida consciente no solo mitiga el cambio climático, sino que mejora drásticamente nuestra calidad de vida actual a través de los siguientes impactos:</p>
+                <ul class="beneficios-lista">
+                    <li><b>Mejora la salud pública:</b> La reducción del uso de combustibles fósiles purifica el aire, disminuyendo enfermedades respiratorias.</li>
+                    <li><b>Ahorro de recursos económicos:</b> La eficiencia energética doméstica y el reciclaje inteligente reducen los costos de vida a largo plazo.</li>
+                    <li><b>Protección de fauna silvestre:</b> Frenar la contaminación plástica en océanos rescata a miles de especies marinas en peligro.</li>
+                    <li><b>Seguridad alimentaria sostenible:</b> La agricultura orgánica protege los nutrientes del suelo, asegurando cosechas saludables para el futuro.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ACCESO AL FORMULARIO -->
+        <section id="unete" style="border-bottom: none;">
+            <h2>Súmate al Cambio Global</h2>
+            <p style="text-align: center; color: #94a3b8;">¿Te gustaría recibir consejos semanales sobre cómo reducir tu huella de carbono y aplicar el residuo cero en casa?</p>
+            <!-- Este botón abre el formulario en pestaña nueva -->
+            <a href="formulario.html" target="_blank" class="btn-link">Unirse a la Causa ↗</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>Página creada para promover el cuidado ecológico y la preservación del planeta 🌍</p>
+    </footer>
+
+</body>
+</html>
